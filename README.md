@@ -21,6 +21,19 @@ This project demonstrates the implementation of a Library Management System usin
 - **Database Creation**: Created a database named `library_db`.
 - **Table Creation**: Created tables for branches, employees, members, books, issued status, and return status. Each table includes relevant columns and relationships.
 
+1.**Database setup**
+
+
+<img width="1241" height="820" alt="library project schema " src="https://github.com/user-attachments/assets/919af072-44a3-485b-b80f-e4fac7d67af6" />
+
+
+
+
+
+
+
+- **Database creation** 
+
 ```sql
 CREATE DATABASE library_db;
 
@@ -401,4 +414,5 @@ This project showcases SQL skills essential for database management and analysis
 - **LinkedIn**: [www.linkedin.com/in/mohamed-osman-68b506360]
 
 Thank you for your interest in this project!
+
 
